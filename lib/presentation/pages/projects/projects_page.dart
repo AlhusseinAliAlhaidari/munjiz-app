@@ -333,7 +333,7 @@ class _ProjectsPageState extends State<ProjectsPage>
                   const SizedBox(width: 4),
                   Expanded(
                     child: Text(
-                      project.location,
+                      project.location as String,
                       style: TextStyle(
                         fontSize: 14,
                         color: Colors.grey[600],
@@ -496,7 +496,7 @@ class _ProjectsPageState extends State<ProjectsPage>
                       children: [
                         _buildDetailRow('الوصف', project.description),
                         _buildDetailRow('الميزانية', '${project.budget.toStringAsFixed(0)} ريال'),
-                        _buildDetailRow('الموقع', project.location),
+                        _buildDetailRow('الموقع', project.location as String),
                         _buildDetailRow('تاريخ الإنشاء', 
                           '${project.createdAt.day}/${project.createdAt.month}/${project.createdAt.year}'),
                         if (project.preferredDate != null)
